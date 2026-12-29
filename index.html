@@ -1,0 +1,1112 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tuyết Đỏ Moscow — Búp Bê Của Ông Trùm</title>
+  <meta name="description" content="Cẩm nang thế giới nhập vai 1-1 Dark Romance Mafia Nga — Viktor Morozov × User giữa mùa đông tuyết dày Moscow, kèm trình lập hồ sơ XML và điện thoại mã hóa." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-noir: #08080A;
+      --bg-elevated: #111014;
+      --bg-card: #16141A;
+      --bg-code: #0B0A0E;
+      --text-primary: #F1EFEA;
+      --text-secondary: #B9B2B8;
+      --text-muted: #8E868D;
+      --crimson: #9E1B32;
+      --crimson-bright: #D62839;
+      --crimson-dim: rgba(158, 27, 50, 0.16);
+      --gold: #C9A96E;
+      --gold-dim: rgba(201, 169, 110, 0.14);
+      --snow: #E8ECEF;
+      --border-subtle: rgba(241, 239, 234, 0.1);
+      --border-crimson: rgba(214, 40, 57, 0.36);
+      --border-gold: rgba(201, 169, 110, 0.3);
+      --shadow-deep: 0 22px 54px rgba(0, 0, 0, 0.65);
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+      --font-sans: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      --ease: 200ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-noir);
+      color: var(--text-primary);
+      font-size: 16px;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: var(--font-sans);
+      line-height: 1.68;
+      color: var(--text-primary);
+      background:
+        radial-gradient(ellipse 75% 48% at 15% 0%, rgba(158, 27, 50, 0.16), transparent 62%),
+        radial-gradient(ellipse 60% 42% at 88% 8%, rgba(201, 169, 110, 0.08), transparent 58%),
+        linear-gradient(180deg, #08080A 0%, #0D0B10 52%, #070709 100%);
+      overflow-x: hidden;
+    }
+
+    ::selection { background: rgba(214, 40, 57, 0.34); color: #FFFFFF; }
+    a { color: var(--gold); text-decoration: none; transition: color var(--ease); }
+    a:hover { color: var(--snow); }
+    button, input, select, textarea { font-family: inherit; font-size: 0.96rem; }
+    button { cursor: pointer; }
+    :focus-visible { outline: 2px solid var(--crimson-bright); outline-offset: 2px; }
+
+    .container {
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Sticky Top Nav */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(8, 8, 10, 0.84);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 62px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-serif);
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      color: var(--text-primary);
+    }
+
+    .brand-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--crimson-bright);
+      box-shadow: 0 0 12px var(--crimson-bright);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      color: var(--text-secondary);
+      font-size: 0.86rem;
+      font-weight: 500;
+      padding: 7px 12px;
+      border-radius: 999px;
+      transition: all var(--ease);
+    }
+
+    .nav-links a:hover {
+      color: var(--text-primary);
+      background: rgba(255, 255, 255, 0.06);
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      padding: 72px 0 56px;
+      border-bottom: 1px solid var(--border-subtle);
+      overflow: hidden;
+    }
+
+    .snow-layer {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0.35;
+      background-image:
+        radial-gradient(2px 2px at 14% 22%, #FFFFFF, transparent),
+        radial-gradient(2px 2px at 36% 68%, #E8ECEF, transparent),
+        radial-gradient(1.5px 1.5px at 58% 18%, #FFFFFF, transparent),
+        radial-gradient(2px 2px at 78% 54%, #E8ECEF, transparent),
+        radial-gradient(1.5px 1.5px at 90% 28%, #FFFFFF, transparent);
+      animation: driftSnow 18s linear infinite;
+    }
+
+    @keyframes driftSnow {
+      0% { transform: translateY(-20px); }
+      100% { transform: translateY(40px); }
+    }
+
+    .hero-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border-subtle);
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--text-secondary);
+    }
+
+    .badge-crimson {
+      border-color: var(--border-crimson);
+      background: var(--crimson-dim);
+      color: #FFD5DA;
+    }
+
+    .badge-gold {
+      border-color: var(--border-gold);
+      background: var(--gold-dim);
+      color: #F3DEC0;
+    }
+
+    h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      line-height: 1.08;
+      margin: 0 0 16px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    h1 span { color: var(--crimson-bright); font-style: italic; }
+
+    .hero-lead {
+      font-size: 1.05rem;
+      color: var(--text-secondary);
+      max-width: 620px;
+      margin: 0 0 26px;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 11px 20px;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      font-size: 0.92rem;
+      border: 1px solid transparent;
+      transition: all var(--ease);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--crimson-bright), var(--crimson));
+      color: #FFFFFF;
+      box-shadow: 0 10px 26px rgba(158, 27, 50, 0.42);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 14px 32px rgba(214, 40, 57, 0.52);
+      color: #FFFFFF;
+    }
+
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.04);
+      border-color: var(--border-gold);
+      color: var(--gold);
+    }
+
+    .btn-ghost:hover {
+      background: var(--gold-dim);
+      color: #FFFFFF;
+    }
+
+    .hero-dossier {
+      background: linear-gradient(160deg, rgba(22, 20, 26, 0.94), rgba(11, 10, 14, 0.96));
+      border: 1px solid var(--border-crimson);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-deep);
+    }
+
+    .dossier-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 12px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid var(--border-subtle);
+      font-size: 0.78rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    .dossier-quote {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.24rem;
+      line-height: 1.5;
+      color: var(--snow);
+      margin: 0 0 16px;
+    }
+
+    .dossier-meta {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      font-size: 0.84rem;
+    }
+
+    .meta-box {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+    }
+
+    .meta-label {
+      display: block;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      margin-bottom: 2px;
+    }
+
+    /* Sections */
+    section {
+      padding: 64px 0;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .section-kicker {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--crimson-bright);
+      margin-bottom: 8px;
+    }
+
+    h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.9rem, 3.2vw, 2.65rem);
+      margin: 0 0 12px;
+      line-height: 1.15;
+    }
+
+    .section-desc {
+      color: var(--text-secondary);
+      max-width: 720px;
+      margin: 0 0 30px;
+    }
+
+    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      transition: border-color var(--ease), transform var(--ease);
+    }
+
+    .card:hover {
+      border-color: var(--border-gold);
+      transform: translateY(-2px);
+    }
+
+    .card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.42rem;
+      margin: 0 0 8px;
+      color: var(--text-primary);
+    }
+
+    .card p {
+      margin: 0;
+      color: var(--text-secondary);
+      font-size: 0.93rem;
+    }
+
+    .tag-line {
+      font-size: 0.78rem;
+      color: var(--gold);
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    /* Viktor Featured + Twitch Scale */
+    .viktor-box {
+      background: linear-gradient(145deg, #18131A, #0F0D12);
+      border: 1px solid var(--border-crimson);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      margin-bottom: 24px;
+    }
+
+    .scale-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 18px 0 14px;
+    }
+
+    .scale-btn {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      transition: all var(--ease);
+    }
+
+    .scale-btn.active, .scale-btn:hover {
+      background: var(--crimson-dim);
+      border-color: var(--crimson-bright);
+      color: #FFFFFF;
+    }
+
+    .scale-detail {
+      background: rgba(8, 8, 10, 0.7);
+      border-left: 3px solid var(--crimson-bright);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      padding: 14px 16px;
+      color: var(--text-primary);
+      font-size: 0.94rem;
+    }
+
+    /* Embedded /phone Preview (Exact .tdm-* Pure CSS Component) */
+    .phone-showcase {
+      display: grid;
+      grid-template-columns: 1fr 340px;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .tdm-phone,.tdm-phone *{box-sizing:border-box}
+    .tdm-phone{max-width:310px;width:100%;min-height:550px;margin:0 auto;background:linear-gradient(170deg,#131016 0%,#08080A 100%);border:2px solid #2C252B;border-radius:34px;padding:12px 11px 10px;color:#EFECE6;font-family:var(--font-sans);box-shadow:0 24px 60px rgba(0,0,0,.78),0 0 0 1px rgba(201,169,110,.2),inset 0 1px 0 rgba(255,255,255,.08);position:relative;overflow:hidden;display:flex;flex-direction:column}
+    .tdm-notch{width:106px;height:20px;background:#040406;border-radius:14px;margin:0 auto 8px;display:flex;align-items:center;justify-content:center;gap:6px;border:1px solid rgba(255,255,255,.06);flex-shrink:0}
+    .tdm-dot{width:6px;height:6px;border-radius:50%;background:#D62839;box-shadow:0 0 8px #D62839;animation:tdm-pulse 1.5s infinite}
+    .tdm-enc{font-size:8.5px;letter-spacing:1.3px;color:#C9A96E;text-transform:uppercase;font-weight:700}
+    .tdm-status{display:flex;justify-content:space-between;align-items:center;gap:6px;font-size:10.5px;color:#B8B0B5;padding:0 4px 8px;border-bottom:1px solid rgba(255,255,255,.08);flex-shrink:0}
+    .tdm-tabs{display:none}
+    .tdm-nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px;margin:8px 0;background:rgba(255,255,255,.04);padding:3px;border-radius:11px;flex-shrink:0}
+    .tdm-nav label{text-align:center;font-size:10px;font-weight:600;padding:7px 2px;border-radius:8px;cursor:pointer;color:#9F969C;transition:all .2s ease;user-select:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    #tdm-t1:checked~.tdm-nav label[for="tdm-t1"],#tdm-t2:checked~.tdm-nav label[for="tdm-t2"],#tdm-t3:checked~.tdm-nav label[for="tdm-t3"],#tdm-t4:checked~.tdm-nav label[for="tdm-t4"]{background:linear-gradient(135deg,#9E1B32,#6E1122);color:#FFF;box-shadow:0 4px 12px rgba(158,27,50,.4)}
+    .tdm-panel{display:none;flex:1;min-height:400px;max-height:430px;overflow-y:auto;padding-right:2px;animation:tdm-fade .25s ease}
+    #tdm-t1:checked~.tdm-p1,#tdm-t2:checked~.tdm-p2,#tdm-t3:checked~.tdm-p3,#tdm-t4:checked~.tdm-p4{display:block}
+    .tdm-msg{padding:9px 10px;border-radius:14px;margin-bottom:8px;font-size:12px;line-height:1.45;word-break:break-word;overflow-wrap:anywhere}
+    .tdm-in{background:#1B171D;border:1px solid rgba(255,255,255,.07);border-bottom-left-radius:4px}
+    .tdm-sender{font-size:10px;font-weight:700;color:#C9A96E;margin-bottom:3px;display:flex;justify-content:space-between;gap:6px}
+    .tdm-typing{display:inline-flex;gap:4px;padding:6px 10px;background:#1B171D;border-radius:12px;margin-top:2px}
+    .tdm-typing span{width:5px;height:5px;border-radius:50%;background:#D62839;animation:tdm-bounce 1.2s infinite}
+    .tdm-typing span:nth-child(2){animation-delay:.2s}.tdm-typing span:nth-child(3){animation-delay:.4s}
+    .tdm-call{display:flex;justify-content:space-between;align-items:center;gap:6px;padding:8px 9px;background:#161318;border-radius:10px;margin-bottom:7px;border-left:3px solid #D62839;font-size:11.5px;word-break:break-word}
+    .tdm-voice{background:#161318;border:1px solid rgba(201,169,110,.25);border-radius:12px;padding:10px;margin-top:8px}
+    .tdm-wave{display:flex;align-items:center;gap:3px;height:22px;margin:6px 0}
+    .tdm-wave i{display:block;width:3px;background:linear-gradient(180deg,#D62839,#C9A96E);border-radius:2px;animation:tdm-eq 1s ease-in-out infinite alternate}
+    .tdm-wave i:nth-child(odd){height:8px}.tdm-wave i:nth-child(even){height:18px;animation-delay:.25s}.tdm-wave i:nth-child(3n){height:13px;animation-delay:.45s}
+    .tdm-radar{width:96px;height:96px;border-radius:50%;margin:14px auto;border:1px solid rgba(214,40,57,.45);background:radial-gradient(circle,rgba(158,27,50,.22) 0%,transparent 70%);position:relative;overflow:hidden}
+    .tdm-radar::after{content:"";position:absolute;inset:0;background:conic-gradient(from 0deg,rgba(214,40,57,.55) 0deg,transparent 75deg);animation:tdm-spin 3.2s linear infinite}
+    .tdm-blip{width:7px;height:7px;border-radius:50%;background:#FF4D5E;position:absolute;top:28%;left:62%;box-shadow:0 0 10px #FF4D5E;animation:tdm-pulse 1.1s infinite}
+    .tdm-card{background:#161318;border:1px solid rgba(255,255,255,.07);border-radius:12px;padding:10px;margin-bottom:8px;font-size:11.5px;position:relative;overflow:hidden;word-break:break-word}
+    .tdm-snow{position:absolute;top:-6px;right:12px;color:rgba(232,236,239,.45);font-size:11px;animation:tdm-fall 4s linear infinite}
+    .tdm-bar{height:6px;background:#262027;border-radius:99px;overflow:hidden;margin-top:6px}
+    .tdm-bar span{display:block;height:100%;background:linear-gradient(90deg,#9E1B32,#C9A96E)}
+    .tdm-home{width:104px;height:4px;background:rgba(255,255,255,.24);border-radius:99px;margin:10px auto 2px;flex-shrink:0}
+    @keyframes tdm-pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.82)}}
+    @keyframes tdm-bounce{0%,80%,100%{transform:translateY(0)}40%{transform:translateY(-4px)}}
+    @keyframes tdm-eq{0%{transform:scaleY(.35)}100%{transform:scaleY(1.15)}}
+    @keyframes tdm-spin{to{transform:rotate(360deg)}}
+    @keyframes tdm-fall{0%{transform:translateY(-8px);opacity:0}20%{opacity:.7}100%{transform:translateY(64px);opacity:0}}
+    @keyframes tdm-fade{from{opacity:0;transform:translateY(3px)}to{opacity:1;transform:translateY(0)}}
+
+    /* Profile XML Builder */
+    .builder-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .form-group { margin-bottom: 16px; }
+    .form-group label {
+      display: block;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
+
+    .helper {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .form-control {
+      width: 100%;
+      background: var(--bg-code);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      padding: 11px 13px;
+      color: var(--text-primary);
+      transition: border-color var(--ease);
+    }
+
+    .form-control:focus {
+      border-color: var(--crimson-bright);
+      outline: none;
+    }
+
+    textarea.form-control { min-height: 78px; resize: vertical; }
+
+    .chip-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 8px;
+    }
+
+    .chip {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 0.78rem;
+      transition: all var(--ease);
+    }
+
+    .chip:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
+    .xml-box {
+      background: var(--bg-code);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      position: sticky;
+      top: 82px;
+    }
+
+    pre {
+      margin: 0;
+      white-space: pre-wrap;
+      word-break: break-word;
+      font-family: var(--font-mono);
+      font-size: 0.83rem;
+      line-height: 1.6;
+      color: #E7E2DC;
+      max-height: 430px;
+      overflow-y: auto;
+    }
+
+    /* Table */
+    .table-wrap { overflow-x: auto; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 13px 14px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    th {
+      color: var(--gold);
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      background: rgba(255, 255, 255, 0.02);
+    }
+    code {
+      font-family: var(--font-mono);
+      background: rgba(214, 40, 57, 0.14);
+      color: #FFD5DA;
+      padding: 2px 7px;
+      border-radius: 6px;
+      font-size: 0.84rem;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      background: linear-gradient(135deg, var(--crimson-bright), var(--crimson));
+      color: #FFFFFF;
+      padding: 12px 18px;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      font-size: 0.88rem;
+      box-shadow: var(--shadow-deep);
+      opacity: 0;
+      transform: translateY(12px);
+      pointer-events: none;
+      transition: all 240ms ease;
+      z-index: 100;
+    }
+    .toast.show { opacity: 1; transform: translateY(0); }
+
+    footer {
+      padding: 36px 0 54px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.86rem;
+    }
+
+    @media (max-width: 960px) {
+      .hero-grid, .phone-showcase, .builder-grid { grid-template-columns: 1fr; }
+      .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .grid-3 { grid-template-columns: 1fr; }
+      .xml-box { position: static; }
+    }
+
+    @media (max-width: 640px) {
+      .grid-2, .grid-4, .dossier-meta { grid-template-columns: 1fr; }
+      .hero { padding: 48px 0 40px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .snow-layer, .tdm-dot, .tdm-typing span, .tdm-wave i, .tdm-radar::after, .tdm-blip, .tdm-snow, .tdm-panel {
+        animation: none !important;
+      }
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top">
+        <span class="brand-dot" aria-hidden="true"></span>
+        Tuyết Đỏ Moscow
+      </a>
+      <nav class="nav-links" aria-label="Điều hướng chính">
+        <a href="#boicanh">Bối Cảnh</a>
+        <a href="#nhanvat">Nhân Vật</a>
+        <a href="#phone-demo">Điện Thoại</a>
+        <a href="#hoso">Lập Hồ Sơ XML</a>
+        <a href="#lenh">Bảng Lệnh</a>
+        <a href="#chuyensinh">Chuyển Sinh</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="snow-layer" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div>
+          <div class="badge-row">
+            <span class="badge badge-crimson">Moscow · -14°C · Mùa Đông Tuyết Dày</span>
+            <span class="badge badge-gold">Dark Romance Mafia Nga · BG</span>
+            <span class="badge">Tuổi &amp; Xưng Hô Để Mở</span>
+          </div>
+          <h1>Tuyết Đỏ Moscow — <span>Búp Bê Của Ông Trùm</span></h1>
+          <p class="hero-lead">
+            Bị chính gã chồng cũ tệ bạc lừa đẩy vào ổ bắt cóc giữa đêm bão tuyết Moscow để gán nợ. Nhưng kẻ đạp tung cánh cửa sắt đêm ấy lại là <strong>Viktor Morozov</strong> — tên Pakhan điên lạnh khét tiếng nhất giới ngầm, kẻ vừa nhìn thấy bạn đã chập mạch phát rồ, hốt thẳng về dinh thự tuyết cưng chiều và âm thầm giăng lưới báo thù chồng cũ.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#hoso">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+              Lập Hồ Sơ XML &amp; Bắt Đầu
+            </a>
+            <a class="btn btn-ghost" href="#phone-demo">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+              Xem Điện Thoại /phone
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-dossier" aria-label="Tóm tắt nhanh thế giới">
+          <div class="dossier-head">
+            <span>Hồ Sơ Rublyovka</span>
+            <span>Bratva · Morozov-Sever</span>
+          </div>
+          <p class="dossier-quote">
+            “Đừng run nữa, babi boo. Ngoài kia lạnh mười bốn độ âm, còn thằng khốn bán em tới đây… đêm nay sẽ bắt đầu biết thế nào là lạnh hơn cả tuyết Moscow.”
+          </p>
+          <div class="dossier-meta">
+            <div class="meta-box">
+              <span class="meta-label">Nhân Vật Chính</span>
+              <strong>Viktor Morozov (31)</strong>
+            </div>
+            <div class="meta-box">
+              <span class="meta-label">Plot Ẩn</span>
+              <strong>Báo Thù Chồng Cũ (2 Pha)</strong>
+            </div>
+            <div class="meta-box">
+              <span class="meta-label">Chế Độ Thân Mật</span>
+              <strong>Mặc Định /nsfw vừa (4 Nấc)</strong>
+            </div>
+            <div class="meta-box">
+              <span class="meta-label">Khởi Đầu</span>
+              <strong>Nhà Kho Cảng Sông Moskva</strong>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="boicanh">
+      <div class="container">
+        <div class="section-kicker">01 · Không Gian Moscow Mùa Đông</div>
+        <h2>Năm Địa Điểm Nhuốm Tuyết Đỏ</h2>
+        <p class="section-desc">
+          Từ nhà kho bỏ hoang lạnh cắt da nơi cuộc đời cũ khép lại, tới dinh thự gỗ thông đen ấm rực lửa lò sưởi ở Rublyovka và những góc tối của thế giới ngầm Moscow.
+        </p>
+        <div class="grid-3" id="locations-grid"></div>
+      </div>
+    </section>
+
+    <section id="nhanvat">
+      <div class="container">
+        <div class="section-kicker">02 · Nhân Vật &amp; Bàn Cờ Báo Thù</div>
+        <h2>Sói Bạch Kim &amp; Bốn Gương Mặt Quanh Dinh Thự</h2>
+        <div class="viktor-box">
+          <span class="tag-line">PAKHAN · MOROZOV-SEVER · NAM · 31 TUỔI</span>
+          <h3 style="font-family:var(--font-serif);font-size:2rem;margin:0 0 10px;">Viktor "Vitya" Morozov</h3>
+          <p style="color:var(--text-secondary);margin:0;">
+            Cao 1m90, tóc bạch kim ánh tro, mắt xám băng nhạt, vết sẹo trắng mảnh cắt đuôi chân mày phải và hình xăm ngôi sao tám cánh dưới cổ áo sơ mi đen. Ngoài xã hội là tên <strong>điên lạnh tàn nhẫn</strong> cười tủm tỉm khi thanh trừng kẻ thù; riêng trước bạn lại <strong>giật mạch phát rồ</strong>, nghiện hơi ấm và mùi hương của bạn như kẻ nghiện tìm thấy liều thuốc duy nhất. Tuyệt đối không bao giờ đánh mắng hay ép buộc khi bạn thật sự sợ.
+          </p>
+          <div class="scale-tabs" role="tablist" aria-label="Thang đo độ giật mạch của Viktor">
+            <button type="button" class="scale-btn active" data-scale="0">Mức 0 · Điên Lạnh</button>
+            <button type="button" class="scale-btn" data-scale="1">Mức 1 · Chập Mạch Nhẹ</button>
+            <button type="button" class="scale-btn" data-scale="2">Mức 2 · Nghiện Babi Boo</button>
+            <button type="button" class="scale-btn" data-scale="3">Mức 3 · Giật Mạch Nguy Hiểm</button>
+            <button type="button" class="scale-btn" data-scale="4">Mức 4 · Phát Rồ Toàn Phần</button>
+          </div>
+          <div class="scale-detail" id="scale-output"></div>
+        </div>
+        <div class="grid-4" id="npcs-grid"></div>
+      </div>
+    </section>
+
+    <section id="phone-demo">
+      <div class="container phone-showcase">
+        <div>
+          <div class="section-kicker">03 · Trải Nghiệm Tương Tác</div>
+          <h2>Điện Thoại Mã Hóa <code>/phone</code></h2>
+          <p class="section-desc">
+            Chiếc điện thoại duy nhất mang giao diện chuyển động trong phòng trò chuyện. Bấm thử ngay 4 tab trên màn hình bên cạnh để xem cách <strong>Bratva OS</strong> hiển thị tin nhắn, cuộc gọi bị chặn của gã chồng cũ, ghi âm sóng âm, radar định vị (được khóa bảo mật ở giai đoạn đầu để giữ trọn bất ngờ) và thời tiết tuyết rơi Moscow.
+          </p>
+          <div class="card">
+            <span class="tag-line">ĐỒNG BỘ THEO TỪNG CHẶNG CỐT TRUYỆN</span>
+            <p>
+              Ở những chặng đầu khi Viktor còn âm thầm xử lý chồng cũ sau lưng bạn, mục <strong>Định Vị</strong> sẽ hiển thị trạng thái khóa mã hóa. Khi bạn dần phát hiện manh mối ở chặng sau, toàn bộ hồ sơ truy lùng và bằng chứng sẽ mở khóa từng lớp một.
+            </p>
+          </div>
+        </div>
+
+        <div class="tdm-phone" aria-label="Xem trước Điện Thoại Mã Hóa Bratva OS">
+          <div class="tdm-notch"><span class="tdm-dot"></span><span class="tdm-enc">BRATVA OS</span></div>
+          <div class="tdm-status"><span>23:14 · -14°C Moscow</span><span>5G MÃ HÓA · 94%</span></div>
+          <input class="tdm-tabs" type="radio" name="tdm-nav" id="tdm-t1" checked>
+          <input class="tdm-tabs" type="radio" name="tdm-nav" id="tdm-t2">
+          <input class="tdm-tabs" type="radio" name="tdm-nav" id="tdm-t3">
+          <input class="tdm-tabs" type="radio" name="tdm-nav" id="tdm-t4">
+          <div class="tdm-nav">
+            <label for="tdm-t1">Tin Nhắn</label>
+            <label for="tdm-t2">Gọi &amp; Âm</label>
+            <label for="tdm-t3">Định Vị</label>
+            <label for="tdm-t4">Tiện Ích</label>
+          </div>
+          <div class="tdm-panel tdm-p1">
+            <div class="tdm-msg tdm-in">
+              <div class="tdm-sender"><span>Viktor (Ông Trùm)</span><span>23:11</span></div>
+              Babi boo ngủ chưa? Tôi vừa mua thêm bánh mật ong Medovik nóng, năm phút nữa lên phòng đắp chăn cho em.
+            </div>
+            <div class="tdm-msg tdm-in">
+              <div class="tdm-sender"><span>Aleksei Volkov</span><span>23:13</span></div>
+              Thưa phu nhân, Bác sĩ Elena đã để sẵn trà hoa cúc ấm trên bàn phòng khách. Chúc phu nhân ngủ ngon.
+            </div>
+            <div class="tdm-typing" aria-label="Viktor đang nhập tin nhắn"><span></span><span></span><span></span></div>
+          </div>
+          <div class="tdm-panel tdm-p2">
+            <div class="tdm-call">
+              <span><strong>Sergei Kovalenko</strong> (Đã chặn tự động)</span>
+              <span style="color:#D62839;font-weight:700;">14 nhỡ</span>
+            </div>
+            <div class="tdm-voice">
+              <div class="tdm-sender"><span>Ghi Âm · Viktor</span><span>00:14</span></div>
+              <div class="tdm-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <div style="font-size:11.5px;color:#CFC8CE;">"Cứ mặc kệ mấy cuộc gọi rác đó đi, Solnyshko. Đừng để tay em lạnh."</div>
+            </div>
+          </div>
+          <div class="tdm-panel tdm-p3">
+            <div class="tdm-radar" aria-hidden="true"><span class="tdm-blip"></span></div>
+            <div class="tdm-card">
+              <div class="tdm-sender"><span>HỒ SƠ MỤC TIÊU</span><span style="color:#D62839;">MÃ HÓA · CHỈ VIKTOR</span></div>
+              <div>Tệp bảo mật cấp Pakhan — mở khóa dần khi bạn phát hiện manh mối trong câu chuyện.</div>
+              <div class="tdm-bar"><span style="width:38%;"></span></div>
+            </div>
+          </div>
+          <div class="tdm-panel tdm-p4">
+            <div class="tdm-card"><span class="tdm-snow" aria-hidden="true">* * *</span><div class="tdm-sender"><span>MOSCOW · RUBLYOVKA</span><span>-14°C</span></div>Tuyết rơi dày ngoài rừng bạch dương · Lò sưởi phòng chính 24°C.</div>
+            <div class="tdm-card"><div class="tdm-sender"><span>NHẠC TRONG DINH THỰ</span><span>Đang phát</span></div>Nocturne in C-sharp Minor — Piano Nga cổ điển</div>
+            <div class="tdm-card"><div class="tdm-sender"><span>VIKTOR VỪA ĐẶT MUA</span><span>Mới</span></div>Áo choàng lông chồn trắng kem · Hộp bánh Medovik · Mứt anh đào tươi</div>
+          </div>
+          <div class="tdm-home"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="hoso">
+      <div class="container">
+        <div class="section-kicker">04 · Lập Hồ Sơ Nhân Vật</div>
+        <h2>Trình Tạo Khối XML <code>&lt;user_profile&gt;</code></h2>
+        <p class="section-desc">
+          Điền thông tin nhân vật của bạn để tạo khối hồ sơ chuẩn dán thẳng vào phòng trò chuyện. Độ tuổi hoàn toàn tùy bạn chọn (có thể bỏ trống), và bí mật riêng sẽ được giữ kín tuyệt đối với Viktor cùng mọi nhân vật khác.
+        </p>
+
+        <div class="builder-grid">
+          <form id="profile-form" class="card" onsubmit="return false;">
+            <div class="form-group">
+              <label for="f-name">Tên nhân vật của bạn</label>
+              <input class="form-control" id="f-name" type="text" placeholder="Ví dụ: An Nhiên / Minh Thư / Alina..." />
+            </div>
+
+            <div class="form-group">
+              <label for="f-age">Độ tuổi (Tùy chọn — có thể bỏ trống)</label>
+              <input class="form-control" id="f-age" type="text" placeholder="Bỏ trống nếu muốn để mở" />
+              <span class="helper">Không bắt buộc điền. Nếu để trống, câu chuyện sẽ tuyệt đối không tự gán con số tuổi cho bạn.</span>
+            </div>
+
+            <div class="form-group">
+              <label for="f-pronouns">Cách xưng hô với Viktor (Tự do)</label>
+              <input class="form-control" id="f-pronouns" type="text" placeholder="Ví dụ: em - anh / tôi - anh / tự do theo mạch thoại" />
+              <div class="chip-row" aria-label="Gợi ý xưng hô nhanh">
+                <button type="button" class="chip" data-pronoun="em - anh">em - anh</button>
+                <button type="button" class="chip" data-pronoun="tôi - anh">tôi - anh</button>
+                <button type="button" class="chip" data-pronoun="tôi - hắn">tôi - hắn</button>
+                <button type="button" class="chip" data-pronoun="tự do theo mạch thoại">Tự do theo mạch thoại</button>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="f-look">Ngoại hình &amp; trang phục đêm bị lừa</label>
+              <textarea class="form-control" id="f-look" placeholder="Ví dụ: Tóc đen dài hơi rối, mặc áo khoác dạ mỏng màu kem dính tuyết, trên cổ tay còn vết hằn dây trói..."></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="f-traits">Tính cách &amp; phản ứng sau cuộc hôn nhân tệ bạc</label>
+              <textarea class="form-control" id="f-traits" placeholder="Ví dụ: Bề ngoài điềm tĩnh cứng cỏi, không dễ khóc nhưng cảnh giác cao độ với sự ngọt ngào bất thường..."></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="f-ex">Ghi chú về cuộc hôn nhân cũ với Sergei (Tùy chọn)</label>
+              <input class="form-control" id="f-ex" type="text" placeholder="Ví dụ: Từng chịu đựng 2 năm bị mắng nhiếc và kiểm soát tài chính trước khi bị lừa..." />
+            </div>
+
+            <div class="form-group" style="margin-bottom:0;">
+              <label for="f-secret">Bí mật riêng (Viktor &amp; NPC tuyệt đối không tự biết)</label>
+              <textarea class="form-control" id="f-secret" placeholder="Ví dụ: Tôi đã lén giấu chiếc USB chứa bằng chứng nợ nần của Sergei trong lớp lót áo khoác..."></textarea>
+            </div>
+          </form>
+
+          <div class="xml-box">
+            <div class="dossier-head" style="margin-bottom:12px;">
+              <span>Khối XML &lt;user_profile&gt;</span>
+              <span style="color:var(--crimson-bright);">Sẵn Sàng Dán</span>
+            </div>
+            <pre id="xml-preview"></pre>
+            <div class="cta-row" style="margin-top:16px;">
+              <button type="button" class="btn btn-primary" id="btn-copy-full">Sao chép XML + Bắt đầu</button>
+              <button type="button" class="btn btn-ghost" id="btn-copy-xml">Chỉ sao chép XML</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="lenh">
+      <div class="container">
+        <div class="section-kicker">05 · Điều Khiển Trải Nghiệm</div>
+        <h2>Bảng Lệnh Tiện Ích &amp; Bốn Nấc Thân Mật</h2>
+        <p class="section-desc">
+          Gửi riêng lệnh hoặc đặt ở đầu lượt hành động. Duy nhất <code>/phone</code> hiển thị giao diện chuyển động; các lệnh tra cứu còn lại hiển thị bằng khung chữ gọn sạch và thông báo dùng khung trích dẫn thanh lịch.
+        </p>
+        <div class="card table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Lệnh</th>
+                <th>Chức Năng &amp; Cách Dùng</th>
+              </tr>
+            </thead>
+            <tbody id="commands-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="chuyensinh">
+      <div class="container">
+        <div class="section-kicker">06 · Giữ Trọn Ký Ức Sang Phòng Mới</div>
+        <h2>Bộ Lệnh Chuyển Sinh (2 Phần)</h2>
+        <p class="section-desc">
+          Khi hành trình đã dài nhiều chục lượt, dùng Phần 1 ở cuối phòng cũ để xuất Hồ Sơ Chuyển Sinh 9 mục (giữ trọn tiến độ báo thù chồng cũ, độ giật mạch của Viktor và tường lửa bí mật), sau đó dán vào Phần 2 ở đầu phòng mới.
+        </p>
+        <div class="grid-2">
+          <div class="card">
+            <span class="tag-line">PHẦN 1 · DÁN VÀO CUỐI PHÒNG CŨ</span>
+            <h3>Xuất Hồ Sơ Chuyển Sinh 9 Mục</h3>
+            <pre id="save-part1" style="background:var(--bg-code);padding:14px;border-radius:10px;border:1px solid var(--border-subtle);margin:12px 0;max-height:240px;"></pre>
+            <button type="button" class="btn btn-primary" data-copy-target="save-part1">Sao chép Phần 1</button>
+          </div>
+          <div class="card">
+            <span class="tag-line">PHẦN 2 · DÁN VÀO ĐẦU PHÒNG MỚI</span>
+            <h3>Nạp Hồ Sơ &amp; Nối Mạch Ngay Lập Tức</h3>
+            <pre id="save-part2" style="background:var(--bg-code);padding:14px;border-radius:10px;border:1px solid var(--border-subtle);margin:12px 0;max-height:240px;"></pre>
+            <button type="button" class="btn btn-ghost" data-copy-target="save-part2">Sao chép Phần 2</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      Tuyết Đỏ Moscow — Búp Bê Của Ông Trùm · Cẩm nang thế giới nhập vai.
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const DATA = {
+      locations: [
+        { tag: 'CẢNH MỞ MÀN · NGOẠI Ô ĐÔNG NAM', name: 'Nhà Kho Cảng Sông Moskva', desc: 'Kho bê tông đóng băng, đèn neon trắng chập chờn và gió tuyết -14°C — nơi gã chồng cũ bán đứng bạn và cũng là nơi Viktor lần đầu nhìn thấy bạn.' },
+        { tag: 'CĂN CỨ CHÍNH · RỪNG BẠCH DƯƠNG', name: 'Dinh Thự Tuyết Rublyovka', desc: 'Biệt thự gỗ thông đen ấm rực lửa lò sưởi, thảm lông cừu dày, thơm mùi trà Samovar mứt anh đào và tủ đồ hiệu chất đầy đồ mới mua riêng cho bạn.' },
+        { tag: 'CÁNH TÂY · KHÓA VÂN TAY', name: 'Phòng Làm Việc & Hầm Rượu', desc: 'Nơi đặt tấm bản đồ Moscow nối chỉ đỏ, camera ngầm và toàn bộ hồ sơ tối mật về ván cờ siết cổ gã chồng cũ Sergei.' },
+        { tag: 'KHÔNG GIAN KÍN DI ĐỘNG', name: 'Xe Bọc Thép Maybach S680', desc: 'Kính chống đạn phủ băng tuyết, ghế da sưởi ấm và chăn cashmere — nơi diễn ra những màn ôm ấp sát rạt giữa đại lộ Moscow đêm khuya.' },
+        { tag: 'THẾ GIỚI NGẦM TRUNG TÂM', name: 'Lounge "Krasnyy Sneg" & Phố Arbat', desc: 'Sòng bài và câu lạc bộ ngầm thuộc quyền Viktor, nơi Sergei hay lui tới đánh bạc và là sân khấu cho màn lật bài thanh toán nợ cũ.' }
+      ],
+      twitchScale: [
+        'Mức 0 — Điên Lạnh (Sói Bạch Kim): Bình tĩnh tuyệt đối, lịch thiệp đến rợn gáy, nghiêng đầu cười khẽ khi ra lệnh xử lý kẻ phản bội không chớp mắt.',
+        'Mức 1 — Chập Mạch Nhẹ: Ánh mắt xám băng khóa chặt vào bạn, ngón tay xoay chiếc nhẫn bạc khắc ấn sói liên tục, giọng hạ thấp ngọt lạ thường.',
+        'Mức 2 — Nghiện Babi Boo: Bám dính lệch chuẩn — tự nhiên kéo bạn vào lòng, rúc mặt vào hõm cổ hít sâu, càu nhàu vụng về bắt ăn bánh Medovik và uống trà nóng.',
+        'Mức 3 — Giật Mạch Nguy Hiểm: Kích hoạt khi nghe tên Sergei hoặc thấy ai chạm vào bạn. Khóe mắt phải giật nhẹ, đồng tử giãn rộng, lửa giận đen đặc hướng ra ngoài nhưng bàn tay đặt lên vai bạn lại ghìm lực nhẹ hết mức.',
+        'Mức 4 — Phát Rồ Toàn Phần: Vừa tàn khốc dọn sạch kẻ thù không còn mảnh giáp, vừa quỳ gối hoặc ghì chặt bạn vào lòng như kẻ nghiện tìm thấy liều thuốc duy nhất giữ mình còn là con người.'
+      ],
+      npcs: [
+        { role: 'CÁNH TAY PHẢI · 34 TUỔI', name: 'Aleksei "Lyosha" Volkov', desc: 'Kính gọng titanium, vest xám chì, tay luôn cầm máy tính bảng da. Chuyên dọn hậu quả, siết nợ Sergei trong bóng tối và cực kỳ kính trọng bạn vì bạn là "phanh an toàn" duy nhất của sếp.' },
+        { role: 'BÁC SĨ RIÊNG · 42 TUỔI', name: 'Bác sĩ Elena Sokolova', desc: 'Ánh mắt sắc mà ấm, thoang thoảng mùi cồn sát trùng pha trà hoa cúc. Người duy nhất trong dinh thự dám mắng thẳng mặt Viktor mỗi khi hắn bám sát không cho bạn nghỉ ngơi.' },
+        { role: 'GÃ CHỒNG CŨ · 33 TUỔI', name: 'Sergei Kovalenko', desc: 'Sĩ diện hão, nghiện cờ bạc, giỏi đổ lỗi và mắng nhiếc người thân. Bán bạn vào ổ bắt cóc để xóa nợ mà không hay biết mình vừa chọc trúng ổ sói điên nhất Moscow.' },
+        { role: 'MÔI GIỚI Ổ BẮT CÓC · 38 TUỔI', name: 'Grigory "Grisha" Orlov', desc: 'Tay anh chị mặt sẹo tham tiền của băng Korshun, kẻ trực tiếp nhận giao kèo từ Sergei và trở thành nhân chứng sống đầu tiên cho màn lật bài.' }
+      ],
+      commands: [
+        ['/phone', 'Mở Điện Thoại Mã Hóa Bratva OS (giao diện chuyển động 4 tab: Tin Nhắn, Cuộc Gọi & Ghi Âm sóng âm, Định Vị báo thù, Thời tiết & Ghi chú).'],
+        ['/dossier', 'Xem Hồ Sơ Báo Thù Chồng Cũ bằng khung chữ gọn sạch (cập nhật theo đúng manh mối bạn đã biết).'],
+        ['/estate', 'Xem Sơ Đồ Dinh Thự Tuyết Rublyovka và tình trạng an ninh từng khu vực.'],
+        ['/pulse', 'Xem Nhịp Mạch Điên Lạnh vs. Mức Độ Giật Mạch Nghiện Babi Boo hiện tại của Viktor.'],
+        ['/nsfw nhẹ | vừa | đậm | tắt', 'Chỉnh 4 nấc thân mật (đồng thuận). Mặc định bật /nsfw vừa — gợi cảm đậm nét, hôn sâu, giữ nhịp thực không cắt cảnh.'],
+        ['/mood lạnh-tàn | giật-mạch | cưng-chiều | báo-thù | chiếm-hữu', 'Điều chỉnh sắc thái chủ đạo của Viktor theo ý thích.'],
+        ['/length 1 | 2 | 3', 'Chọn độ dài mỗi lượt truyện (Mức 1 gọn sắc · Mức 2 tiêu chuẩn mặc định · Mức 3 sâu dài).'],
+        ['/tua [thời gian/nơi] · /noi · /recap', 'Tua cảnh mượt mà, nối tiếp khi lượt bị ngắt chữ, hoặc xem tóm tắt mạch truyện hiện tại.'],
+        ['(OOC: ghi chú)', 'Trao đổi riêng ngoài cốt truyện để điều chỉnh nhịp độ hoặc gợi ý tình huống.']
+      ],
+      openingText: 'Bắt đầu',
+      savePart1: `(OOC: LỆNH CHUYỂN SINH — TỔNG KẾT TOÀN BỘ HỒ SƠ ĐỂ CHUYỂN PHÒNG TRÒ CHUYỆN MỚI)
+
+Hãy DỪNG CÂU CHUYỆN NGAY TẠI ĐÂY. KHÔNG đẩy cốt truyện thêm, chỉ dùng văn bản thuần (0% HTML/XML), không tự gán tuổi nếu tôi để mở, và xuất đủ 9 mục:
+I. HỒ SƠ NHÂN VẬT CỦA TÔI (Tên, BG, xưng hô, tuổi để mở/đã khai, ngoại hình, tính cách, bí mật chưa lộ)
+II. TRẠNG THÁI VIKTOR MOROZOV (Chặng 1–5, Độ Giật Mạch 0–4, trang phục, biệt danh, quà đã tặng)
+III. TIẾN ĐỘ PLOT ẨN BÁO THÙ (Giai đoạn ngầm/rò rỉ/mở sân khấu, tình trạng Sergei & Grisha, mức độ tôi đã biết)
+IV. DÀN NHÂN VẬT PHỤ (Aleksei, Bác sĩ Elena và nhân vật phát sinh)
+V. BIÊN NIÊN SỬ CÁC CỘT MỐC ĐÃ QUA
+VI. TƯỜNG LỬA NHẬN THỨC (Ai biết gì — ai tuyệt đối chưa biết gì)
+VII. LỊCH SỬ TƯƠNG TÁC THÂN MẬT (nếu có)
+VIII. DỮ LIỆU ĐIỆN THOẠI /phone GẦN NHẤT
+IX. KHUNG HÌNH ĐÓNG BĂNG & CÀI ĐẶT (/nsfw, /mood, /length, trích nguyên văn 2–4 câu cuối cùng)`,
+      savePart2: `(OOC: NẠP HỒ SƠ CHUYỂN SINH — TIẾP TỤC HÀNH TRÌNH TỪ PHÒNG TRÒ CHUYỆN CŨ)
+
+Dưới đây là toàn bộ HỒ SƠ CHUYỂN SINH 9 mục từ phòng trò chuyện trước. Hãy ghi nhận 100% là sự thật cố định, khôi phục đúng Chặng 1–5, tiến độ Plot Ẩn Báo Thù, Độ Giật Mạch (0–4), cách xưng hô, không tự gán tuổi nếu để mở, giữ chặt Tường lửa nhận thức và đúng định dạng hiển thị (thông báo dùng >, duy nhất /phone dùng giao diện chuyển động, lệnh khác dùng khung chữ, cuối lượt có Nhật Ký Tuyết Đỏ). Nối mạch gọn 2–3 câu ngay tại KHUNG HÌNH ĐÓNG BĂNG rồi tiếp tục tự nhiên.
+
+--- BẮT ĐẦU HỒ SƠ CHUYỂN SINH ---
+
+[Dán bản Hồ Sơ Chuyển Sinh 9 mục vào đây]
+
+--- KẾT THÚC HỒ SƠ CHUYỂN SINH ---`
+    };
+
+    // Render static sections
+    document.getElementById('locations-grid').innerHTML = DATA.locations.map(loc => `
+      <article class="card">
+        <span class="tag-line">${loc.tag}</span>
+        <h3>${loc.name}</h3>
+        <p>${loc.desc}</p>
+      </article>
+    `).join('');
+
+    document.getElementById('npcs-grid').innerHTML = DATA.npcs.map(npc => `
+      <article class="card">
+        <span class="tag-line">${npc.role}</span>
+        <h3>${npc.name}</h3>
+        <p>${npc.desc}</p>
+      </article>
+    `).join('');
+
+    document.getElementById('commands-body').innerHTML = DATA.commands.map(([cmd, desc]) => `
+      <tr>
+        <td><code>${cmd}</code></td>
+        <td>${desc}</td>
+      </tr>
+    `).join('');
+
+    document.getElementById('save-part1').textContent = DATA.savePart1;
+    document.getElementById('save-part2').textContent = DATA.savePart2;
+
+    // Twitch Scale tabs
+    const scaleOut = document.getElementById('scale-output');
+    scaleOut.textContent = DATA.twitchScale[0];
+    document.querySelectorAll('.scale-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.scale-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        scaleOut.textContent = DATA.twitchScale[Number(btn.dataset.scale)];
+      });
+    });
+
+    // XML Profile Builder
+    const fields = {
+      name: document.getElementById('f-name'),
+      age: document.getElementById('f-age'),
+      pronouns: document.getElementById('f-pronouns'),
+      look: document.getElementById('f-look'),
+      traits: document.getElementById('f-traits'),
+      ex: document.getElementById('f-ex'),
+      secret: document.getElementById('f-secret')
+    };
+
+    function escAttr(str) {
+      return str.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    }
+
+    function escText(str) {
+      return str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    }
+
+    function buildXml() {
+      const name = (fields.name.value.trim() || 'Tên_Nhân_Vật');
+      const age = (fields.age.value.trim() || 'để mở');
+      const pronouns = (fields.pronouns.value.trim() || 'tự do theo mạch thoại');
+      const look = (fields.look.value.trim() || 'Tự do mô tả ngoại hình & trang phục đêm bị lừa');
+      const traits = (fields.traits.value.trim() || 'Cảnh giác nhưng cứng cỏi sau cuộc hôn nhân tệ bạc');
+      const ex = (fields.ex.value.trim() || 'Chồng cũ Sergei tệ bạc, nợ nần và lừa đẩy vào ổ bắt cóc');
+      const secret = (fields.secret.value.trim() || 'Chưa khai báo bí mật riêng');
+
+      return `<user_profile>\n  <character name="${escAttr(name)}" gender="Nữ (BG)" age="${escAttr(age)}" pronouns="${escAttr(pronouns)}" />\n  <appearance look="${escAttr(look)}" />\n  <personality traits="${escAttr(traits)}" />\n  <backstory_hook ex_husband_note="${escAttr(ex)}" />\n  <secrets ooc_only="true">${escText(secret)}</secrets>\n</user_profile>`;
+    }
+
+    const xmlPreview = document.getElementById('xml-preview');
+    function updatePreview() { xmlPreview.textContent = buildXml(); }
+    Object.values(fields).forEach(el => el.addEventListener('input', updatePreview));
+    updatePreview();
+
+    // Pronoun quick chips
+    document.querySelectorAll('.chip').forEach(chip => {
+      chip.addEventListener('click', () => {
+        fields.pronouns.value = chip.dataset.pronoun;
+        updatePreview();
+      });
+    });
+
+    // Clipboard & Toast
+    const toastEl = document.getElementById('toast');
+    let toastTimer;
+    function showToast(msg) {
+      toastEl.textContent = msg;
+      toastEl.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2400);
+    }
+
+    async function copyText(text, label) {
+      try {
+        await navigator.clipboard.writeText(text);
+        showToast(label);
+      } catch {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        ta.remove();
+        showToast(label);
+      }
+    }
+
+    document.getElementById('btn-copy-xml').addEventListener('click', () => {
+      copyText('```xml\n' + buildXml() + '\n```', 'Đã sao chép khối XML <user_profile>!');
+    });
+
+    document.getElementById('btn-copy-full').addEventListener('click', () => {
+      copyText('```xml\n' + buildXml() + '\n```\n\n' + DATA.openingText, 'Đã sao chép XML + Bắt đầu!');
+    });
+
+    document.querySelectorAll('[data-copy-target]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const target = document.getElementById(btn.dataset.copyTarget);
+        if (target) copyText(target.textContent, 'Đã sao chép nội dung Chuyển Sinh!');
+      });
+    });
+  </script>
+</body>
+</html>
